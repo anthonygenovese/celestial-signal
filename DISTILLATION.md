@@ -19,12 +19,14 @@ Active four months out of the year. Idle the other eight. Not a limitation — a
 ## Before External Authorization
 Quantify first. All signals that come through during this window are what the visual waveform will be. No authorization to anyone outside the region until the readings are established and understood.
 
-## Proposition: X as Signal Output
+## Proposition: X and BitChat as Signal Output
 X is the preferred broadcast surface for the emittance. The post is the waveform made public — text plus media, timestamped, attributable, and reachable inside and outside the geofence as a record of what was read.
 
-The architecture stays open. X is primary, not exclusive. The output layer is abstracted so any other platform can be added later as a secondary or fallback channel without rewriting the gate, relay, or observation layers. Swapping or adding a broadcast surface is a configuration change, not a rebuild.
+BitChat is the offline complement. It runs on Bluetooth mesh with no internet required, so the signal can still move between devices inside the geofence when connectivity fails or is deliberately absent. X carries the public record; BitChat carries the local, infrastructure-independent copy.
 
-The proposition is this: the signal's value is in the reading. The platform is just the frequency it rides on. X is chosen because its API is public, its format is minimal, and its reach matches the intent of putting a verified waveform in front of people who chose to look.
+The architecture stays open. X and BitChat are primary, not exclusive. The output layer is abstracted so any other platform can be added later as a secondary or fallback channel without rewriting the gate, relay, or observation layers. Swapping or adding a broadcast surface is a configuration change, not a rebuild.
+
+The proposition is this: the signal's value is in the reading. The platform is just the frequency it rides on. X is chosen because its API is public, its format is minimal, and its reach matches the intent of putting a verified waveform in front of people who chose to look. BitChat is chosen because it needs no tower, no provider, and no permission — only proximity.
 
 ## Business Model
 ??
@@ -44,3 +46,4 @@ Solar wind and coronal mass ejections already shift Earth's magnetic field measu
 - What does the four-month window map to in orbital mechanics?
 - Who verifies the waveform is real and not synthesized?
 - What does secondary broadcast on non-X platforms require at the relay layer?
+- How does BitChat mesh delivery interact with the geofence boundary?
